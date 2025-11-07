@@ -40,6 +40,25 @@ circle = sketch.sketchCurves.sketchCircles.addByCenterRadius(
     {radius}
 )
 """,
+    "DrawArc": """
+# Draw an arc
+import math
+centerPoint = adsk.core.Point3D.create({center_x}, {center_y}, {center_z})
+# Calculate start point based on center, radius, and start angle
+start_angle_rad = math.radians({start_angle})
+startPoint = adsk.core.Point3D.create(
+    {center_x} + {radius} * math.cos(start_angle_rad),
+    {center_y} + {radius} * math.sin(start_angle_rad),
+    {center_z}
+)
+# Convert sweep angle to radians
+sweep_angle_rad = math.radians({sweep_angle})
+arc = sketch.sketchCurves.sketchArcs.addByCenterStartSweep(
+    centerPoint,
+    startPoint,
+    sweep_angle_rad
+)
+""",
     "Extrude": """
 # Extrude the profile
 prof = sketch.profiles.item({profile_index})

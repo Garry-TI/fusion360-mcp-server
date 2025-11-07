@@ -116,6 +116,7 @@ The server currently supports the following Fusion 360 tools:
 - **CreateSketch**: Creates a new sketch on a specified plane
 - **DrawRectangle**: Draws a rectangle in the active sketch
 - **DrawCircle**: Draws a circle in the active sketch
+- **DrawArc**: Draws an arc in the active sketch
 - **Extrude**: Extrudes a profile into a 3D body
 - **Revolve**: Revolves a profile around an axis
 
